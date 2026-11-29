@@ -1,10 +1,10 @@
 # TechTicker｜硬體價格週期監控
 
-> 最後更新：**2026-11-28**
+> 最後更新：**2026-11-29**
 
-## Downturn Readiness：**15.0/100**
+## Downturn Readiness：**25.0/100**
 
-目前階段：**主升／供給吃緊**
+目前階段：**過熱但尚未反轉**
 
 分數越高，代表越接近 2022～2023 式的「需求降溫＋庫存累積＋供給追上」下跌環境。這是規則式早期警報，不是投資建議。
 
@@ -12,7 +12,7 @@
 
 | 事件 | 狀態 | 權重 | 最近證據 |
 |---|---:|---:|---|
-| 四大 CSP 下修 AI／資料中心 CapEx 指引 | ⚪ UNKNOWN | 20% | — |
+| 四大 CSP 下修 AI／資料中心 CapEx 指引 | 🟠 WATCH | 20% | [Investors nervous about AI spending slowdown after industry warnings - Reuters](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSzVYeGFhZVhKUVVIZjBFWEF4ck1qZ2p2cUxaYmNMTzkycW9TUXJsbUFXOV80RF9Kb1BQamFzejg0enZFaHRlRGdUaGgzeUpUUGpsbW1BNnNJVWFOanVmZFJDMjBQYWYtT0hPSG5MUUlTYlZweWN5VDFyWndKWl9WNVBLWFFHUVl6dkJhem5EdGduY1ZpcjhuVjd6NDF1TXN5T1REdUZrYUhrajQ1aXdvd2EzcUNMTFBidmVJR0FtLTRWZw?oc=5) |
 | AI Server 出貨預測首次明顯下修 | 🟢 CLEAR | 15% | [HBM Supply Constraints Persist, 2027 Price Outlook Revised Upward with Blended ASP Forecast to Rise 121% YoY, Says TrendForce - TrendForce](https://news.google.com/rss/articles/CBMicEFVX3lxTE1NWnFzWXRpRkFBX0g3SV9NYzduSmtoMWx3Tk9CaXVGLUpfVHNhUkRJeWJFdFBHUVdmYkxoemtCaVRlQVNsM0g2UUxGUnJGaXVBZS04OWctVGlXZ016WTQzTUlsRy10eXFESlBuYlVHNjU?oc=5) |
 | CSP Server DRAM 庫存持續累積 | ⚪ UNKNOWN | 15% | — |
 | NAND 供需轉正／合約價 QoQ 轉跌 | ⚪ UNKNOWN | 20% | — |
