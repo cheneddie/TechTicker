@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "scores": {
     "downturn_readiness": 25.0,
     "phase": "過熱但尚未反轉",
@@ -18,12 +18,12 @@
       "signal_score": 2.0,
       "evidence": [
         {
-          "title": "Investors nervous about AI spending slowdown after industry warnings - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSzVYeGFhZVhKUVVIZjBFWEF4ck1qZ2p2cUxaYmNMTzkycW9TUXJsbUFXOV80RF9Kb1BQamFzejg0enZFaHRlRGdUaGgzeUpUUGpsbW1BNnNJVWFOanVmZFJDMjBQYWYtT0hPSG5MUUlTYlZweWN5VDFyWndKWl9WNVBLWFFHUVl6dkJhem5EdGduY1ZpcjhuVjd6NDF1TXN5T1REdUZrYUhrajQ1aXdvd2EzcUNMTFBidmVJR0FtLTRWZw?oc=5",
-          "description": "Investors nervous about AI spending slowdown after industry warnings Reuters",
-          "published": "2026-09-15T07:00:00+00:00",
+          "title": "Capex cuts could be 'unwelcome' but extend the cycle: BofA (NVDA:NASDAQ) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNGIxbU4xbGdwa0h0b3NWLVlwV096elRYalc4Q181MlNRUW5QU2hDVTZ5aU1kQ2tURmdkcnE0NkZhaDZlMHQ1czZiX2NXYXNfbDVSM1V1SEpmcU5vU0lDOEs5aTRRVGRONW91TzRkZ1k2bmh2Qi1MU1hFelhVNXpHUTRwV2JxQW81Vm1hMzJfUkhNMVRHelFtZw?oc=5",
+          "description": "Capex cuts could be 'unwelcome' but extend the cycle: BofA (NVDA:NASDAQ) Seeking Alpha",
+          "published": "2026-11-02T08:00:00+00:00",
           "matched_trigger": [
-            "spending slowdown"
+            "capex cut"
           ],
           "matched_watch": [],
           "matched_counter": [],
@@ -31,7 +31,7 @@
         }
       ],
       "counter_evidence": [],
-      "items_scanned": 48
+      "items_scanned": 60
     },
     {
       "id": "ai_server_forecast_down",
@@ -81,7 +81,7 @@
           "signal_score": -2.0
         }
       ],
-      "items_scanned": 50
+      "items_scanned": 49
     },
     {
       "id": "csp_dram_inventory_buildup",
@@ -103,7 +103,7 @@
       "signal_score": 0.0,
       "evidence": [],
       "counter_evidence": [],
-      "items_scanned": 7
+      "items_scanned": 8
     },
     {
       "id": "memory_vendor_discounting",
@@ -127,7 +127,7 @@
         }
       ],
       "counter_evidence": [],
-      "items_scanned": 38
+      "items_scanned": 39
     },
     {
       "id": "dram_fab_output_earlier",
@@ -151,7 +151,7 @@
         }
       ],
       "counter_evidence": [],
-      "items_scanned": 38
+      "items_scanned": 57
     }
   ],
   "fred": {
