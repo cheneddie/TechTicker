@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "scores": {
     "downturn_readiness": 25.0,
     "phase": "過熱但尚未反轉",
@@ -15,7 +15,7 @@
       "weight": 20,
       "state": "WATCH",
       "multiplier": 0.5,
-      "signal_score": 2.0,
+      "signal_score": 4.0,
       "evidence": [
         {
           "title": "Capex cuts could be 'unwelcome' but extend the cycle: BofA (NVDA:NASDAQ) - Seeking Alpha",
@@ -28,10 +28,22 @@
           "matched_watch": [],
           "matched_counter": [],
           "signal_score": 2.0
+        },
+        {
+          "title": "Microsoft adjusts capex outlook due to accounting change, not a spending slowdown - Crypto Briefing",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40WTloSGZrenczZ1NGM0tKaHF1OFVtbUhKLV9MZG83RDFKc2t1bHo1OExZOVdtcVBXUEZpTGR6TlVJallRZlExQUlXQzg4b1hzbmJidWR5Z2lCS3NQVHBndkVKdjk2bXJVNkNabXJiX09QNzlYSGZ2TDNBeWR5UQ?oc=5",
+          "description": "Microsoft adjusts capex outlook due to accounting change, not a spending slowdown Crypto Briefing",
+          "published": "2026-08-10T07:00:00+00:00",
+          "matched_trigger": [
+            "spending slowdown"
+          ],
+          "matched_watch": [],
+          "matched_counter": [],
+          "signal_score": 2.0
         }
       ],
       "counter_evidence": [],
-      "items_scanned": 60
+      "items_scanned": 59
     },
     {
       "id": "ai_server_forecast_down",
@@ -59,19 +71,6 @@
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pbTNIMXR6STBhZFlLX2EtYUhGWW5DdU9LOXFQWlhFVlVxOU0zZzJuOTZaRDRUbkhIMC10UkFxY1Q2RXU0QzNHQ3ZvSW1hczlFTGJfVF96SU9KdXd0MF9ERG9mZ01mSU5UTUdLcS1OQzE?oc=5",
           "description": "Early Purchases Lift 2026 Smartphone Production Above Expectations; Full-Year Forecast Raised to 1.07 Billion Units, Says TrendForce TrendForce",
           "published": "2026-09-08T07:00:00+00:00",
-          "matched_trigger": [],
-          "matched_watch": [],
-          "matched_counter": [
-            "forecast raised",
-            "raised to"
-          ],
-          "signal_score": -2.0
-        },
-        {
-          "title": "AI Server Shipments Forecast Raised to Nearly 31% YoY in 2026 as 90% Surge in CSP CapEx Fuels Infrastructure Expansion, Says TrendForce - TrendForce",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zWlRsRkZ1eDQ4X0tmN2ZmQTZlYWNuQkc3MlFmTm9MNU0xU2R2dkVDYWlYNzRLdzdQdjI2YlFLOFVXS1JLS211UFpYVDhQVi1iUUFPMTRZNW5IOF9yNnlIVG5xYXdVRkFVY0IwTjFkejk?oc=5",
-          "description": "AI Server Shipments Forecast Raised to Nearly 31% YoY in 2026 as 90% Surge in CSP CapEx Fuels Infrastructure Expansion, Says TrendForce TrendForce",
-          "published": "2026-08-03T07:00:00+00:00",
           "matched_trigger": [],
           "matched_watch": [],
           "matched_counter": [
@@ -111,7 +110,7 @@
       "weight": 15,
       "state": "WATCH",
       "multiplier": 0.5,
-      "signal_score": 2.0,
+      "signal_score": 4.0,
       "evidence": [
         {
           "title": "CXMT Says No Thank You to Apple’s Demand For A Price Cut, as Huawei And Xiaomi Hand It Rare Leverage – Report - Wccftech",
@@ -124,10 +123,35 @@
           "matched_watch": [],
           "matched_counter": [],
           "signal_score": 2.0
+        },
+        {
+          "title": "Changxin Rejects Apple's Price Cut Demand: Sets Prices No Lower Than Samsung & SK Hynix, Eliminating Apple's Bargaining Power - eu.36kr.com",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KeXpyT20wN1RJUjh3RE5NMEttX1Z5bUNIQlpaT2FTNnY5ek9udGhDdThyOTFnVnRrQThVa1VQYXI1NFNoN1pTY2JHZTE2N1dhZllN?oc=5",
+          "description": "Changxin Rejects Apple's Price Cut Demand: Sets Prices No Lower Than Samsung & SK Hynix, Eliminating Apple's Bargaining Power eu.36kr.com",
+          "published": "2026-08-05T07:00:00+00:00",
+          "matched_trigger": [
+            "price cut"
+          ],
+          "matched_watch": [],
+          "matched_counter": [],
+          "signal_score": 2.0
         }
       ],
-      "counter_evidence": [],
-      "items_scanned": 39
+      "counter_evidence": [
+        {
+          "title": "Fresh Round of Memory Price Hikes Brewing as Enterprise-Grade Chip Channel Quotes Climb 'Day by Day' - finance.biggo.com",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoNGdYQ3dzWTFLd1NkcEVrMlU2VTVHUVM2c042Z2xUTl94ZXVqQ3dJYmRXOS1wT0l1dURWaVNPSEJlX0xJcDlRZE9tUlJDc2RibEZ0R1Zpa3Njdnc0MkhkYjJnSGNWY1h4eExfeTM0dzhaZzc2dVE?oc=5",
+          "description": "Fresh Round of Memory Price Hikes Brewing as Enterprise-Grade Chip Channel Quotes Climb 'Day by Day' finance.biggo.com",
+          "published": "2026-11-10T08:00:00+00:00",
+          "matched_trigger": [],
+          "matched_watch": [],
+          "matched_counter": [
+            "price hike"
+          ],
+          "signal_score": -1.0
+        }
+      ],
+      "items_scanned": 57
     },
     {
       "id": "dram_fab_output_earlier",
