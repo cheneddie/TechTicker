@@ -1,8 +1,8 @@
 # TechTicker｜硬體價格週期監控
 
-> 最後更新：**2026-12-04**
+> 最後更新：**2026-12-05**
 
-## Downturn Readiness：**7.5/100**
+## Downturn Readiness：**17.5/100**
 
 目前階段：**主升／供給吃緊**
 
@@ -12,8 +12,8 @@
 
 | 事件 | 狀態 | 權重 | 最近證據 |
 |---|---:|---:|---|
-| 四大 CSP 下修 AI／資料中心 CapEx 指引 | ⚪ UNKNOWN | 20% | — |
-| AI Server 出貨預測首次明顯下修 | 🟢 CLEAR | 15% | [HBM Supply Constraints Persist, 2027 Price Outlook Revised Upward with Blended ASP Forecast to Rise 121% YoY, Says TrendForce - TrendForce](https://news.google.com/rss/articles/CBMicEFVX3lxTE1NWnFzWXRpRkFBX0g3SV9NYzduSmtoMWx3Tk9CaXVGLUpfVHNhUkRJeWJFdFBHUVdmYkxoemtCaVRlQVNsM0g2UUxGUnJGaXVBZS04OWctVGlXZ016WTQzTUlsRy10eXFESlBuYlVHNjU?oc=5) |
+| 四大 CSP 下修 AI／資料中心 CapEx 指引 | 🟠 WATCH | 20% | [Capex cuts could be 'unwelcome' but extend the cycle: BofA (NVDA:NASDAQ) - Seeking Alpha](https://news.google.com/rss/articles/CBMimAFBVV95cUxPNGIxbU4xbGdwa0h0b3NWLVlwV096elRYalc4Q181MlNRUW5QU2hDVTZ5aU1kQ2tURmdkcnE0NkZhaDZlMHQ1czZiX2NXYXNfbDVSM1V1SEpmcU5vU0lDOEs5aTRRVGRONW91TzRkZ1k2bmh2Qi1MU1hFelhVNXpHUTRwV2JxQW81Vm1hMzJfUkhNMVRHelFtZw?oc=5) |
+| AI Server 出貨預測首次明顯下修 | 🟢 CLEAR | 15% | [TrendForce Cuts 2027 AI Server Shipment Growth Forecast to 30% as Component Shortages and Export Controls Bite - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFB2M0tOQWZZaU1VTUVkSGpRXzRUbmNwVFNIdHB3NnUwVktYSHd1ZFA1aGUtVXBPOEF1bkVEWnJHdTZVdnJTS3ZwNXBXMXRuaGVyT2VsSlZTU01nSmFQQ09PREVKQXN6OEJhM1pBcDR0aVpNTG5CQnc?oc=5) |
 | CSP Server DRAM 庫存持續累積 | ⚪ UNKNOWN | 15% | — |
 | NAND 供需轉正／合約價 QoQ 轉跌 | ⚪ UNKNOWN | 20% | — |
 | Samsung／SK hynix／Micron 從配額轉向降價搶單 | 🟢 CLEAR | 15% | [Fresh Round of Memory Price Hikes Brewing as Enterprise-Grade Chip Channel Quotes Climb 'Day by Day' - finance.biggo.com](https://news.google.com/rss/articles/CBMidkFVX3lxTFBoNGdYQ3dzWTFLd1NkcEVrMlU2VTVHUVM2c042Z2xUTl94ZXVqQ3dJYmRXOS1wT0l1dURWaVNPSEJlX0xJcDlRZE9tUlJDc2RibEZ0R1Zpa3Njdnc0MkhkYjJnSGNWY1h4eExfeTM0dzhaZzc2dVE?oc=5) |
