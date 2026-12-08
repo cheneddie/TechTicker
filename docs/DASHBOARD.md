@@ -1,10 +1,10 @@
 # TechTicker｜硬體價格週期監控
 
-> 最後更新：**2026-12-07**
+> 最後更新：**2026-12-08**
 
-## Downturn Readiness：**27.5/100**
+## Downturn Readiness：**17.5/100**
 
-目前階段：**過熱但尚未反轉**
+目前階段：**主升／供給吃緊**
 
 分數越高，代表越接近 2022～2023 式的「需求降溫＋庫存累積＋供給追上」下跌環境。這是規則式早期警報，不是投資建議。
 
@@ -12,7 +12,7 @@
 
 | 事件 | 狀態 | 權重 | 最近證據 |
 |---|---:|---:|---|
-| 四大 CSP 下修 AI／資料中心 CapEx 指引 | 🔴 TRIGGERED | 20% | [Neocloud Capex Cut 40% to $754.8B by 2030 - shattered.io](https://news.google.com/rss/articles/CBMipgFBVV95cUxQbWlPTUotM2lpdU1EanZEYmNLLWJqYzJBVG9wbThPMEtCMzlXWUhLRDViRjRqeGZkaUh2MFhLV1NDVWpEV1hQSE9BR2gxZDRCQnhvQ2ROTHRxN2tWSzRkU21neTlQWnYxamdpdFBmUDUzWS12OE5wOTZrcWpXYXR2dlp6U1dMS2tfbUZoTVA1N3hxNUM0Q2Q5dUFjY2w1bnZBOFdZMTNB?oc=5) |
+| 四大 CSP 下修 AI／資料中心 CapEx 指引 | 🟠 WATCH | 20% | [Neocloud Capex Cut 40% to $754.8B Through 2030 - shattered.io](https://news.google.com/rss/articles/CBMipgFBVV95cUxQbWlPTUotM2lpdU1EanZEYmNLLWJqYzJBVG9wbThPMEtCMzlXWUhLRDViRjRqeGZkaUh2MFhLV1NDVWpEV1hQSE9BR2gxZDRCQnhvQ2ROTHRxN2tWSzRkU21neTlQWnYxamdpdFBmUDUzWS12OE5wOTZrcWpXYXR2dlp6U1dMS2tfbUZoTVA1N3hxNUM0Q2Q5dUFjY2w1bnZBOFdZMTNB?oc=5) |
 | AI Server 出貨預測首次明顯下修 | 🟢 CLEAR | 15% | [TrendForce cuts 2027 AI server shipment growth forecast to 30% - Telecompaper](https://news.google.com/rss/articles/CBMipwFBVV95cUxOXzVIRlFGdzBmTl9DWUlkcVpoeUJiVEFBOFBTLThBS0FzZDB4bUNmeHZEZXlsb1E4bzByLUt1S2d1eFdsaFBka2stR2luWjZoaDQzVGFxVERGUWc3T1BHdXdDeEY5M3duS1Q0MVByZno1M3RheFJPcFhkenJYMFltYTZWS1RrZ0h6a3JoZVhya2EzSUZCUUxWQ2UwbU42dFd1UUNhSVFnTQ?oc=5) |
 | CSP Server DRAM 庫存持續累積 | ⚪ UNKNOWN | 15% | — |
 | NAND 供需轉正／合約價 QoQ 轉跌 | ⚪ UNKNOWN | 20% | — |
