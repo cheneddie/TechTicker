@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "scores": {
     "downturn_readiness": 17.5,
     "phase": "主升／供給吃緊",
@@ -55,9 +55,9 @@
       "evidence": [],
       "counter_evidence": [
         {
-          "title": "TrendForce Cuts 2027 AI Server Shipment Growth Forecast to 30% as Component Shortages and Export Controls Bite - BigGo Finance",
+          "title": "TrendForce Cuts 2027 AI Server Shipment Growth Forecast to 30% as Component Shortages and Export Controls Bite - finance.biggo.com",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2M0tOQWZZaU1VTUVkSGpRXzRUbmNwVFNIdHB3NnUwVktYSHd1ZFA1aGUtVXBPOEF1bkVEWnJHdTZVdnJTS3ZwNXBXMXRuaGVyT2VsSlZTU01nSmFQQ09PREVKQXN6OEJhM1pBcDR0aVpNTG5CQnc?oc=5",
-          "description": "TrendForce Cuts 2027 AI Server Shipment Growth Forecast to 30% as Component Shortages and Export Controls Bite BigGo Finance",
+          "description": "TrendForce Cuts 2027 AI Server Shipment Growth Forecast to 30% as Component Shortages and Export Controls Bite finance.biggo.com",
           "published": "2026-12-05T02:05:00+00:00",
           "matched_trigger": [],
           "matched_watch": [],
@@ -92,7 +92,7 @@
           "signal_score": -2.0
         }
       ],
-      "items_scanned": 50
+      "items_scanned": 52
     },
     {
       "id": "csp_dram_inventory_buildup",
@@ -162,7 +162,7 @@
         }
       ],
       "counter_evidence": [],
-      "items_scanned": 58
+      "items_scanned": 57
     }
   ],
   "fred": {
