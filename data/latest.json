@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "scores": {
     "downturn_readiness": 17.5,
     "phase": "主升／供給吃緊",
@@ -92,7 +92,7 @@
           "signal_score": -2.0
         }
       ],
-      "items_scanned": 52
+      "items_scanned": 51
     },
     {
       "id": "csp_dram_inventory_buildup",
@@ -162,7 +162,7 @@
         }
       ],
       "counter_evidence": [],
-      "items_scanned": 57
+      "items_scanned": 58
     }
   ],
   "fred": {
