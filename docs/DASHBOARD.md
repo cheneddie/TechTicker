@@ -1,6 +1,6 @@
 # TechTicker｜硬體價格週期監控
 
-> 最後更新：**2026-12-19**
+> 最後更新：**2026-12-20**
 
 ## Downturn Readiness：**25.0/100**
 
@@ -13,7 +13,7 @@
 | 事件 | 狀態 | 權重 | 最近證據 |
 |---|---:|---:|---|
 | 四大 CSP 下修 AI／資料中心 CapEx 指引 | 🟠 WATCH | 20% | [Neocloud Capex Cut 40% to $754.8B Through 2030 - shattered.io](https://news.google.com/rss/articles/CBMipgFBVV95cUxQbWlPTUotM2lpdU1EanZEYmNLLWJqYzJBVG9wbThPMEtCMzlXWUhLRDViRjRqeGZkaUh2MFhLV1NDVWpEV1hQSE9BR2gxZDRCQnhvQ2ROTHRxN2tWSzRkU21neTlQWnYxamdpdFBmUDUzWS12OE5wOTZrcWpXYXR2dlp6U1dMS2tfbUZoTVA1N3hxNUM0Q2Q5dUFjY2w1bnZBOFdZMTNB?oc=5) |
-| AI Server 出貨預測首次明顯下修 | 🟢 CLEAR | 15% | [TrendForce Cuts 2027 AI Server Shipment Growth Forecast to 30% as Component Shortages and Export Controls Bite - finance.biggo.com](https://news.google.com/rss/articles/CBMidkFVX3lxTFB2M0tOQWZZaU1VTUVkSGpRXzRUbmNwVFNIdHB3NnUwVktYSHd1ZFA1aGUtVXBPOEF1bkVEWnJHdTZVdnJTS3ZwNXBXMXRuaGVyT2VsSlZTU01nSmFQQ09PREVKQXN6OEJhM1pBcDR0aVpNTG5CQnc?oc=5) |
+| AI Server 出貨預測首次明顯下修 | 🟢 CLEAR | 15% | [TrendForce cuts 2027 AI server shipment growth forecast to 30% - Telecompaper](https://news.google.com/rss/articles/CBMipwFBVV95cUxOXzVIRlFGdzBmTl9DWUlkcVpoeUJiVEFBOFBTLThBS0FzZDB4bUNmeHZEZXlsb1E4bzByLUt1S2d1eFdsaFBka2stR2luWjZoaDQzVGFxVERGUWc3T1BHdXdDeEY5M3duS1Q0MVByZno1M3RheFJPcFhkenJYMFltYTZWS1RrZ0h6a3JoZVhya2EzSUZCUUxWQ2UwbU42dFd1UUNhSVFnTQ?oc=5) |
 | CSP Server DRAM 庫存持續累積 | ⚪ UNKNOWN | 15% | — |
 | NAND 供需轉正／合約價 QoQ 轉跌 | ⚪ UNKNOWN | 20% | — |
 | Samsung／SK hynix／Micron 從配額轉向降價搶單 | 🟠 WATCH | 15% | [3 China Tech Giants Push Memory Price Cuts as DRAM Slips - shattered.io](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZlJoWWlfaHVmSUtQVV9HOHBIRDJXTDl3YUI2QVgyak9nUWFwWkUyUUhoaHlhQzRBSnRSRGRobFRjT3hIZWYwVjFWTVBEa0ZoVE5WdllDcnZlYWg5QkNpM1VNRzNSTmxVTFM1ZkRUc19BMUF1V211Z3FsTEVVTDJCQ0p3SkY3MXZta2xOaFJmOHVHX1J3VnpQdDl4ZjRiRTg?oc=5) |
