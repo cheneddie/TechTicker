@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "scores": {
     "downturn_readiness": 25.0,
     "phase": "過熱但尚未反轉",
@@ -42,7 +42,20 @@
           "signal_score": 2.0
         }
       ],
-      "counter_evidence": [],
+      "counter_evidence": [
+        {
+          "title": "Why Is Meta (META) Crashing After Earnings? EPS Missed 14%, FCF Hit $784M, Capex Raised Again - TradingKey",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUVBQQnREaHBhVnByYVlfMGZjWVFzOG1TMnFiT0V4cEpObHFId0s0UHdLdV9UMzVVUnowdG5XcU90cUFLdFBTN08xZUtMcHZNcDJvZjllMVFfemdxQlN3eGlBRVZ0eFZieS1Ka3VVTkhYY3o4ZndEM2JvQjZZYjEwM2VHSGRMUUFqTHZKQ045SjJ1cGNNdE9oZHlReFZQajl0MnkyMUVGOF9JVWN4SzdKMVdjQldabVpFLXJmQktwb1I0Z1dKUC16VUNqcw?oc=5",
+          "description": "Why Is Meta (META) Crashing After Earnings? EPS Missed 14%, FCF Hit $784M, Capex Raised Again TradingKey",
+          "published": "2026-12-19T14:47:20+00:00",
+          "matched_trigger": [],
+          "matched_watch": [],
+          "matched_counter": [
+            "capex raised"
+          ],
+          "signal_score": -1.0
+        }
+      ],
       "items_scanned": 59
     },
     {
@@ -67,18 +80,6 @@
           "signal_score": -1.0
         },
         {
-          "title": "TrendForce Cuts AI Server Outlook, Trims 2027 Shipment Growth to About 30% - finance.biggo.com",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qTGZUb0N5akJsaFIwdHdRRTkydjdnZS1SLTFnRUp1LWFSaDRKVEFGNzBfYTRLQS1xeDZ5YWJNVGhCQUI3RTg3WnhCMnBnRC1pREV6LThSMkdjbHRYdEc3aVFYMHBsWFNsM1I4MmRLMkR0ampQREE?oc=5",
-          "description": "TrendForce Cuts AI Server Outlook, Trims 2027 Shipment Growth to About 30% finance.biggo.com",
-          "published": "2026-12-04T08:25:00+00:00",
-          "matched_trigger": [],
-          "matched_watch": [],
-          "matched_counter": [
-            "shipment growth"
-          ],
-          "signal_score": -1.0
-        },
-        {
           "title": "TrendForce Cuts 2027 AI Server Shipment Growth Forecast to 30% as Component Shortages and Export Controls Bite - BigGo Finance",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2M0tOQWZZaU1VTUVkSGpRXzRUbmNwVFNIdHB3NnUwVktYSHd1ZFA1aGUtVXBPOEF1bkVEWnJHdTZVdnJTS3ZwNXBXMXRuaGVyT2VsSlZTU01nSmFQQ09PREVKQXN6OEJhM1pBcDR0aVpNTG5CQnc?oc=5",
           "description": "TrendForce Cuts 2027 AI Server Shipment Growth Forecast to 30% as Component Shortages and Export Controls Bite BigGo Finance",
@@ -89,9 +90,21 @@
             "shipment growth"
           ],
           "signal_score": -1.0
+        },
+        {
+          "title": "TrendForce Cuts AI Server Outlook, Trims 2027 Shipment Growth to About 30% - finance.biggo.com",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qTGZUb0N5akJsaFIwdHdRRTkydjdnZS1SLTFnRUp1LWFSaDRKVEFGNzBfYTRLQS1xeDZ5YWJNVGhCQUI3RTg3WnhCMnBnRC1pREV6LThSMkdjbHRYdEc3aVFYMHBsWFNsM1I4MmRLMkR0ampQREE?oc=5",
+          "description": "TrendForce Cuts AI Server Outlook, Trims 2027 Shipment Growth to About 30% finance.biggo.com",
+          "published": "2026-12-04T08:00:00+00:00",
+          "matched_trigger": [],
+          "matched_watch": [],
+          "matched_counter": [
+            "shipment growth"
+          ],
+          "signal_score": -1.0
         }
       ],
-      "items_scanned": 49
+      "items_scanned": 48
     },
     {
       "id": "csp_dram_inventory_buildup",
@@ -102,7 +115,7 @@
       "signal_score": 0.0,
       "evidence": [],
       "counter_evidence": [],
-      "items_scanned": 3
+      "items_scanned": 2
     },
     {
       "id": "nand_oversupply_price_down",
@@ -148,9 +161,21 @@
             "price hike"
           ],
           "signal_score": -1.0
+        },
+        {
+          "title": "Memory Shortage May Drag On Until 2030; Memory Chip Stocks Plunge, Apple Forced to Raise Prices - BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96T1E2SGEzeWtobmZGYnVfSTY1V0lNUW40Z25WVGpaZ3RsekN6eWFlWlpMQ0h6UmxSYWlCWDM3WnlNd3JBQVd6NkNWWlhTNUFuWURBb1hZOEZsakRpMlpZZHpTZE1ZYmRNcG16d2VCaUFIam9seUE?oc=5",
+          "description": "Memory Shortage May Drag On Until 2030; Memory Chip Stocks Plunge, Apple Forced to Raise Prices BigGo Finance",
+          "published": "2026-11-05T05:02:04+00:00",
+          "matched_trigger": [],
+          "matched_watch": [],
+          "matched_counter": [
+            "raise prices"
+          ],
+          "signal_score": -1.0
         }
       ],
-      "items_scanned": 57
+      "items_scanned": 58
     },
     {
       "id": "dram_fab_output_earlier",
