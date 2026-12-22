@@ -1,8 +1,8 @@
 # TechTicker｜硬體價格週期監控
 
-> 最後更新：**2026-12-21**
+> 最後更新：**2026-12-22**
 
-## Downturn Readiness：**25.0/100**
+## Downturn Readiness：**32.5/100**
 
 目前階段：**過熱但尚未反轉**
 
@@ -16,7 +16,7 @@
 | AI Server 出貨預測首次明顯下修 | 🟢 CLEAR | 15% | [TrendForce cuts 2027 AI server shipment growth forecast to 30% - Telecompaper](https://news.google.com/rss/articles/CBMipwFBVV95cUxOXzVIRlFGdzBmTl9DWUlkcVpoeUJiVEFBOFBTLThBS0FzZDB4bUNmeHZEZXlsb1E4bzByLUt1S2d1eFdsaFBka2stR2luWjZoaDQzVGFxVERGUWc3T1BHdXdDeEY5M3duS1Q0MVByZno1M3RheFJPcFhkenJYMFltYTZWS1RrZ0h6a3JoZVhya2EzSUZCUUxWQ2UwbU42dFd1UUNhSVFnTQ?oc=5) |
 | CSP Server DRAM 庫存持續累積 | ⚪ UNKNOWN | 15% | — |
 | NAND 供需轉正／合約價 QoQ 轉跌 | ⚪ UNKNOWN | 20% | — |
-| Samsung／SK hynix／Micron 從配額轉向降價搶單 | 🟠 WATCH | 15% | [3 China Tech Giants Push Memory Price Cuts as DRAM Slips - shattered.io](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZlJoWWlfaHVmSUtQVV9HOHBIRDJXTDl3YUI2QVgyak9nUWFwWkUyUUhoaHlhQzRBSnRSRGRobFRjT3hIZWYwVjFWTVBEa0ZoVE5WdllDcnZlYWg5QkNpM1VNRzNSTmxVTFM1ZkRUc19BMUF1V211Z3FsTEVVTDJCQ0p3SkY3MXZta2xOaFJmOHVHX1J3VnpQdDl4ZjRiRTg?oc=5) |
+| Samsung／SK hynix／Micron 從配額轉向降價搶單 | 🔴 TRIGGERED | 15% | [Apple's Push for Price Cuts Hits a Wall: Samsung Electro-Mechanics Rejects MLCC Discount for First Time as AI Demand Rewrites Supply Chain Bargaining - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFB0X2txV3JabHFMYW5URnZLTkx6eGdobFN6ZTN2MXNlLVVkcHVHZFRLbzNnQ3JxRlpiNWlpX3RGS2Yyc3c3UVhtMnFsaG03dnRidk0xM3pUYkFCNXowek1ibXFUdW9aWHpxX01FMmtWWkZIeFNseEE?oc=5) |
 | DRAM 新廠大量產出時程由 2028 提前至 2027 | 🟠 WATCH | 15% | [[News] TSMC’s Taichung 1.4nm P1, P2 Fabs Could Begin Mass Production in 2027, Ahead of 2028 Plan - TrendForce](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOUNMQVljR3VnakJqanNtcjBjY0h0d1NFZGpFUmN2cEpvUm1LcHF6UjVEanZRbFlGNXpVNU51RkxoN0Fla2VsVm1wSmZ1VmxqbU9MZGQ4WnZuallyZVNWYkhDTXYwNUxpbFZjZDNIVEZmelJmOTBRUTR5WVFxSGdZOE9iaUlSTk9pU202b01tLWRpaF9BLXZZSUtDLVJ4VGU2bGJnY29FemtpZVlkSFYxU1lNb0J0OXl0Rjk3cGZkejUtSG9BZ3R0NUxNd1JwcVFK?oc=5) |
 
 ### 公開價格代理
