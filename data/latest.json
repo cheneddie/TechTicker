@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "scores": {
     "downturn_readiness": 32.5,
     "phase": "過熱但尚未反轉",
@@ -55,18 +55,6 @@
       "evidence": [],
       "counter_evidence": [
         {
-          "title": "TrendForce cuts 2027 AI server shipment growth forecast to 30% - Telecompaper",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOXzVIRlFGdzBmTl9DWUlkcVpoeUJiVEFBOFBTLThBS0FzZDB4bUNmeHZEZXlsb1E4bzByLUt1S2d1eFdsaFBka2stR2luWjZoaDQzVGFxVERGUWc3T1BHdXdDeEY5M3duS1Q0MVByZno1M3RheFJPcFhkenJYMFltYTZWS1RrZ0h6a3JoZVhya2EzSUZCUUxWQ2UwbU42dFd1UUNhSVFnTQ?oc=5",
-          "description": "TrendForce cuts 2027 AI server shipment growth forecast to 30% Telecompaper",
-          "published": "2026-12-06T08:00:00+00:00",
-          "matched_trigger": [],
-          "matched_watch": [],
-          "matched_counter": [
-            "shipment growth"
-          ],
-          "signal_score": -1.0
-        },
-        {
           "title": "TrendForce Cuts 2027 AI Server Shipment Growth Forecast to 30% as Component Shortages and Export Controls Bite - BigGo Finance",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2M0tOQWZZaU1VTUVkSGpRXzRUbmNwVFNIdHB3NnUwVktYSHd1ZFA1aGUtVXBPOEF1bkVEWnJHdTZVdnJTS3ZwNXBXMXRuaGVyT2VsSlZTU01nSmFQQ09PREVKQXN6OEJhM1pBcDR0aVpNTG5CQnc?oc=5",
           "description": "TrendForce Cuts 2027 AI Server Shipment Growth Forecast to 30% as Component Shortages and Export Controls Bite BigGo Finance",
@@ -89,9 +77,21 @@
             "shipment growth"
           ],
           "signal_score": -1.0
+        },
+        {
+          "title": "HBM Supply Constraints Persist, 2027 Price Outlook Revised Upward with Blended ASP Forecast to Rise 121% YoY, Says TrendForce - TrendForce",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NWnFzWXRpRkFBX0g3SV9NYzduSmtoMWx3Tk9CaXVGLUpfVHNhUkRJeWJFdFBHUVdmYkxoemtCaVRlQVNsM0g2UUxGUnJGaXVBZS04OWctVGlXZ016WTQzTUlsRy10eXFESlBuYlVHNjU?oc=5",
+          "description": "HBM Supply Constraints Persist, 2027 Price Outlook Revised Upward with Blended ASP Forecast to Rise 121% YoY, Says TrendForce TrendForce",
+          "published": "2026-09-29T07:00:00+00:00",
+          "matched_trigger": [],
+          "matched_watch": [],
+          "matched_counter": [
+            "revised upward"
+          ],
+          "signal_score": -1.0
         }
       ],
-      "items_scanned": 48
+      "items_scanned": 49
     },
     {
       "id": "csp_dram_inventory_buildup",
@@ -102,7 +102,7 @@
       "signal_score": 0.0,
       "evidence": [],
       "counter_evidence": [],
-      "items_scanned": 2
+      "items_scanned": 3
     },
     {
       "id": "nand_oversupply_price_down",
@@ -113,7 +113,7 @@
       "signal_score": 0.0,
       "evidence": [],
       "counter_evidence": [],
-      "items_scanned": 7
+      "items_scanned": 6
     },
     {
       "id": "memory_vendor_discounting",
@@ -121,7 +121,7 @@
       "weight": 15,
       "state": "TRIGGERED",
       "multiplier": 1.0,
-      "signal_score": 8.0,
+      "signal_score": 6.0,
       "evidence": [
         {
           "title": "Apple's Push for Price Cuts Hits a Wall: Samsung Electro-Mechanics Rejects MLCC Discount for First Time as AI Demand Rewrites Supply Chain Bargaining - BigGo Finance",
@@ -135,18 +135,6 @@
           "matched_watch": [],
           "matched_counter": [],
           "signal_score": 4.0
-        },
-        {
-          "title": "3 China Tech Giants Push Memory Price Cuts as DRAM Slips - shattered.io",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZlJoWWlfaHVmSUtQVV9HOHBIRDJXTDl3YUI2QVgyak9nUWFwWkUyUUhoaHlhQzRBSnRSRGRobFRjT3hIZWYwVjFWTVBEa0ZoVE5WdllDcnZlYWg5QkNpM1VNRzNSTmxVTFM1ZkRUc19BMUF1V211Z3FsTEVVTDJCQ0p3SkY3MXZta2xOaFJmOHVHX1J3VnpQdDl4ZjRiRTg?oc=5",
-          "description": "3 China Tech Giants Push Memory Price Cuts as DRAM Slips shattered.io",
-          "published": "2026-12-18T13:47:57+00:00",
-          "matched_trigger": [
-            "price cut"
-          ],
-          "matched_watch": [],
-          "matched_counter": [],
-          "signal_score": 2.0
         },
         {
           "title": "China's AI Big Three Reverse Course and Cut Orders: Alibaba, Tencent, ByteDance Reportedly Demand Price Cuts from Samsung, SK Hynix and Seek to Trim Multi-Year Purchase Commitments - BigGo Finance",
@@ -178,7 +166,7 @@
           "title": "Memory Shortage May Drag On Until 2030; Memory Chip Stocks Plunge, Apple Forced to Raise Prices - BigGo Finance",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96T1E2SGEzeWtobmZGYnVfSTY1V0lNUW40Z25WVGpaZ3RsekN6eWFlWlpMQ0h6UmxSYWlCWDM3WnlNd3JBQVd6NkNWWlhTNUFuWURBb1hZOEZsakRpMlpZZHpTZE1ZYmRNcG16d2VCaUFIam9seUE?oc=5",
           "description": "Memory Shortage May Drag On Until 2030; Memory Chip Stocks Plunge, Apple Forced to Raise Prices BigGo Finance",
-          "published": "2026-11-05T05:02:04+00:00",
+          "published": "2026-11-04T08:00:00+00:00",
           "matched_trigger": [],
           "matched_watch": [],
           "matched_counter": [
