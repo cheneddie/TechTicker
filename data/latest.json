@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "scores": {
-    "downturn_readiness": 32.5,
-    "phase": "過熱但尚未反轉",
-    "event_score": 32.5,
+    "downturn_readiness": 40.0,
+    "phase": "築頂監控",
+    "event_score": 40.0,
     "price_confirmation_score": null,
     "capex_confirmation_score": null
   },
@@ -49,11 +49,62 @@
       "id": "ai_server_forecast_down",
       "label_zh": "AI Server 出貨預測首次明顯下修",
       "weight": 15,
-      "state": "CLEAR",
-      "multiplier": 0.0,
-      "signal_score": 0.0,
-      "evidence": [],
+      "state": "WATCH",
+      "multiplier": 0.5,
+      "signal_score": 3.0,
+      "evidence": [
+        {
+          "title": "AI Spending Forecast Cut by 40% as Semiconductor Stocks Slide - Howl.Link",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1UOHZpUklsSERubjlKcUpTWDNoYWNCTVdVcUNmdXBuVktFLWxzQmpSNGlPZ2pmSUNiVVJR?oc=5",
+          "description": "AI Spending Forecast Cut by 40% as Semiconductor Stocks Slide Howl.Link",
+          "published": "2026-12-07T14:06:10+00:00",
+          "matched_trigger": [
+            "forecast cut"
+          ],
+          "matched_watch": [],
+          "matched_counter": [],
+          "signal_score": 2.0
+        },
+        {
+          "title": "2027 AI Server Shipment Growth Forecast Cut to 28–29% Amid Tighter U.S. Export Controls and Component Supply Imbalances, Says TrendForce - TrendForce",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOVXlsalY5WW5tOVJvT2lzcTlqNUpRR1ZkNlQ1OENPbmpIY0NCVE9wMjNEdTBpSTdnVmRHZjB0SEswc2hHWDZ2ZVJnV0V2Q3pjY0Z5MkYzMllPd3FFYmxOemhoWkU5T2NTMy1rQlpjT24?oc=5",
+          "description": "2027 AI Server Shipment Growth Forecast Cut to 28–29% Amid Tighter U.S. Export Controls and Component Supply Imbalances, Says TrendForce TrendForce",
+          "published": "2026-12-23T06:01:59+00:00",
+          "matched_trigger": [
+            "forecast cut"
+          ],
+          "matched_watch": [],
+          "matched_counter": [
+            "shipment growth"
+          ],
+          "signal_score": 1.0
+        }
+      ],
       "counter_evidence": [
+        {
+          "title": "[TrendForce cuts 2027 global AI server shipment growth forecast to 28–29%] - Shanghai Metals Market",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQmQzQzVxSTFSblpUYmoxVGpBaVBwNEpnS0UwcEhoMFFGRzBqSEc5YnowWUFqU19haHlIbk9lemRwZW10T2xYbVJmblF6alZ2TklZa0x3UGR0RWZSM3R0QjVtaXcxNUhpMmVKcG9acXBWczJWeG8wVE5WdVJyM1RYR0JaVVNLT29sVDJJQjlYRjcwQ2JzdzN1ekxkQkJmdHNqaTFNVW9RVlMtcjBpRkM1ay1zMWsxNWdhZ0kwdC1ReUFPTGhxRm1jaFFrQkdETGIxTzRrejljbndDUDF6MlVGSHR4SVlyTm11Umc?oc=5",
+          "description": "[TrendForce cuts 2027 global AI server shipment growth forecast to 28–29%] Shanghai Metals Market",
+          "published": "2026-12-24T01:29:00+00:00",
+          "matched_trigger": [],
+          "matched_watch": [],
+          "matched_counter": [
+            "shipment growth"
+          ],
+          "signal_score": -1.0
+        },
+        {
+          "title": "Two Headwinds Converge: U.S. Restrictions and Component Shortages Persist, 2027 AI Server Shipment Growth Estimated to Slow to 28% - BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OZl9iTjJWNENmTFFobjl2Z2h0QzRoZXBFSEt5ZlRFQm9pbDdiSFJiY1otQmIwX0xLQXo1LWYtbk5wWjA1ampwZFJCWGNVYld6LWRDUjhkZFB0b2ZfcmZGM1B2d2dQOXRWRS0zSVpqanBlTndTQ0E?oc=5",
+          "description": "Two Headwinds Converge: U.S. Restrictions and Component Shortages Persist, 2027 AI Server Shipment Growth Estimated to Slow to 28% BigGo Finance",
+          "published": "2026-12-23T10:25:00+00:00",
+          "matched_trigger": [],
+          "matched_watch": [],
+          "matched_counter": [
+            "shipment growth"
+          ],
+          "signal_score": -1.0
+        },
         {
           "title": "TrendForce Cuts 2027 AI Server Shipment Growth Forecast to 30% as Component Shortages and Export Controls Bite - BigGo Finance",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2M0tOQWZZaU1VTUVkSGpRXzRUbmNwVFNIdHB3NnUwVktYSHd1ZFA1aGUtVXBPOEF1bkVEWnJHdTZVdnJTS3ZwNXBXMXRuaGVyT2VsSlZTU01nSmFQQ09PREVKQXN6OEJhM1pBcDR0aVpNTG5CQnc?oc=5",
@@ -63,30 +114,6 @@
           "matched_watch": [],
           "matched_counter": [
             "shipment growth"
-          ],
-          "signal_score": -1.0
-        },
-        {
-          "title": "TrendForce Cuts AI Server Outlook, Trims 2027 Shipment Growth to About 30% - finance.biggo.com",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qTGZUb0N5akJsaFIwdHdRRTkydjdnZS1SLTFnRUp1LWFSaDRKVEFGNzBfYTRLQS1xeDZ5YWJNVGhCQUI3RTg3WnhCMnBnRC1pREV6LThSMkdjbHRYdEc3aVFYMHBsWFNsM1I4MmRLMkR0ampQREE?oc=5",
-          "description": "TrendForce Cuts AI Server Outlook, Trims 2027 Shipment Growth to About 30% finance.biggo.com",
-          "published": "2026-12-04T08:00:00+00:00",
-          "matched_trigger": [],
-          "matched_watch": [],
-          "matched_counter": [
-            "shipment growth"
-          ],
-          "signal_score": -1.0
-        },
-        {
-          "title": "HBM Supply Constraints Persist, 2027 Price Outlook Revised Upward with Blended ASP Forecast to Rise 121% YoY, Says TrendForce - TrendForce",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NWnFzWXRpRkFBX0g3SV9NYzduSmtoMWx3Tk9CaXVGLUpfVHNhUkRJeWJFdFBHUVdmYkxoemtCaVRlQVNsM0g2UUxGUnJGaXVBZS04OWctVGlXZ016WTQzTUlsRy10eXFESlBuYlVHNjU?oc=5",
-          "description": "HBM Supply Constraints Persist, 2027 Price Outlook Revised Upward with Blended ASP Forecast to Rise 121% YoY, Says TrendForce TrendForce",
-          "published": "2026-09-29T07:00:00+00:00",
-          "matched_trigger": [],
-          "matched_watch": [],
-          "matched_counter": [
-            "revised upward"
           ],
           "signal_score": -1.0
         }
@@ -121,7 +148,7 @@
       "weight": 15,
       "state": "TRIGGERED",
       "multiplier": 1.0,
-      "signal_score": 6.0,
+      "signal_score": 8.0,
       "evidence": [
         {
           "title": "Apple's Push for Price Cuts Hits a Wall: Samsung Electro-Mechanics Rejects MLCC Discount for First Time as AI Demand Rewrites Supply Chain Bargaining - BigGo Finance",
@@ -135,6 +162,18 @@
           "matched_watch": [],
           "matched_counter": [],
           "signal_score": 4.0
+        },
+        {
+          "title": "3 China Tech Giants Push Memory Price Cuts as DRAM Slips - shattered.io",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZlJoWWlfaHVmSUtQVV9HOHBIRDJXTDl3YUI2QVgyak9nUWFwWkUyUUhoaHlhQzRBSnRSRGRobFRjT3hIZWYwVjFWTVBEa0ZoVE5WdllDcnZlYWg5QkNpM1VNRzNSTmxVTFM1ZkRUc19BMUF1V211Z3FsTEVVTDJCQ0p3SkY3MXZta2xOaFJmOHVHX1J3VnpQdDl4ZjRiRTg?oc=5",
+          "description": "3 China Tech Giants Push Memory Price Cuts as DRAM Slips shattered.io",
+          "published": "2026-12-18T13:47:57+00:00",
+          "matched_trigger": [
+            "price cut"
+          ],
+          "matched_watch": [],
+          "matched_counter": [],
+          "signal_score": 2.0
         },
         {
           "title": "China's AI Big Three Reverse Course and Cut Orders: Alibaba, Tencent, ByteDance Reportedly Demand Price Cuts from Samsung, SK Hynix and Seek to Trim Multi-Year Purchase Commitments - BigGo Finance",
@@ -159,18 +198,6 @@
           "matched_watch": [],
           "matched_counter": [
             "price hike"
-          ],
-          "signal_score": -1.0
-        },
-        {
-          "title": "Memory Shortage May Drag On Until 2030; Memory Chip Stocks Plunge, Apple Forced to Raise Prices - BigGo Finance",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96T1E2SGEzeWtobmZGYnVfSTY1V0lNUW40Z25WVGpaZ3RsekN6eWFlWlpMQ0h6UmxSYWlCWDM3WnlNd3JBQVd6NkNWWlhTNUFuWURBb1hZOEZsakRpMlpZZHpTZE1ZYmRNcG16d2VCaUFIam9seUE?oc=5",
-          "description": "Memory Shortage May Drag On Until 2030; Memory Chip Stocks Plunge, Apple Forced to Raise Prices BigGo Finance",
-          "published": "2026-11-04T08:00:00+00:00",
-          "matched_trigger": [],
-          "matched_watch": [],
-          "matched_counter": [
-            "raise prices"
           ],
           "signal_score": -1.0
         }
@@ -199,7 +226,7 @@
         }
       ],
       "counter_evidence": [],
-      "items_scanned": 58
+      "items_scanned": 57
     }
   ],
   "fred": {
