@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "scores": {
     "downturn_readiness": 40.0,
     "phase": "築頂監控",
@@ -21,7 +21,7 @@
           "title": "Neocloud Capex Cut 40% to $754.8B Through 2030 - shattered.io",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbWlPTUotM2lpdU1EanZEYmNLLWJqYzJBVG9wbThPMEtCMzlXWUhLRDViRjRqeGZkaUh2MFhLV1NDVWpEV1hQSE9BR2gxZDRCQnhvQ2ROTHRxN2tWSzRkU21neTlQWnYxamdpdFBmUDUzWS12OE5wOTZrcWpXYXR2dlp6U1dMS2tfbUZoTVA1N3hxNUM0Q2Q5dUFjY2w1bnZBOFdZMTNB?oc=5",
           "description": "Neocloud Capex Cut 40% to $754.8B Through 2030 shattered.io",
-          "published": "2026-12-19T13:18:46+00:00",
+          "published": "2026-12-21T17:13:59+00:00",
           "matched_trigger": [
             "capex cut"
           ],
@@ -82,18 +82,6 @@
       ],
       "counter_evidence": [
         {
-          "title": "[TrendForce cuts 2027 global AI server shipment growth forecast to 28–29%] - Shanghai Metals Market",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQmQzQzVxSTFSblpUYmoxVGpBaVBwNEpnS0UwcEhoMFFGRzBqSEc5YnowWUFqU19haHlIbk9lemRwZW10T2xYbVJmblF6alZ2TklZa0x3UGR0RWZSM3R0QjVtaXcxNUhpMmVKcG9acXBWczJWeG8wVE5WdVJyM1RYR0JaVVNLT29sVDJJQjlYRjcwQ2JzdzN1ekxkQkJmdHNqaTFNVW9RVlMtcjBpRkM1ay1zMWsxNWdhZ0kwdC1ReUFPTGhxRm1jaFFrQkdETGIxTzRrejljbndDUDF6MlVGSHR4SVlyTm11Umc?oc=5",
-          "description": "[TrendForce cuts 2027 global AI server shipment growth forecast to 28–29%] Shanghai Metals Market",
-          "published": "2026-12-24T01:29:00+00:00",
-          "matched_trigger": [],
-          "matched_watch": [],
-          "matched_counter": [
-            "shipment growth"
-          ],
-          "signal_score": -1.0
-        },
-        {
           "title": "Two Headwinds Converge: U.S. Restrictions and Component Shortages Persist, 2027 AI Server Shipment Growth Estimated to Slow to 28% - BigGo Finance",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OZl9iTjJWNENmTFFobjl2Z2h0QzRoZXBFSEt5ZlRFQm9pbDdiSFJiY1otQmIwX0xLQXo1LWYtbk5wWjA1ampwZFJCWGNVYld6LWRDUjhkZFB0b2ZfcmZGM1B2d2dQOXRWRS0zSVpqanBlTndTQ0E?oc=5",
           "description": "Two Headwinds Converge: U.S. Restrictions and Component Shortages Persist, 2027 AI Server Shipment Growth Estimated to Slow to 28% BigGo Finance",
@@ -109,6 +97,18 @@
           "title": "TrendForce Cuts 2027 AI Server Shipment Growth Forecast to 30% as Component Shortages and Export Controls Bite - BigGo Finance",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2M0tOQWZZaU1VTUVkSGpRXzRUbmNwVFNIdHB3NnUwVktYSHd1ZFA1aGUtVXBPOEF1bkVEWnJHdTZVdnJTS3ZwNXBXMXRuaGVyT2VsSlZTU01nSmFQQ09PREVKQXN6OEJhM1pBcDR0aVpNTG5CQnc?oc=5",
           "description": "TrendForce Cuts 2027 AI Server Shipment Growth Forecast to 30% as Component Shortages and Export Controls Bite BigGo Finance",
+          "published": "2026-12-04T08:00:00+00:00",
+          "matched_trigger": [],
+          "matched_watch": [],
+          "matched_counter": [
+            "shipment growth"
+          ],
+          "signal_score": -1.0
+        },
+        {
+          "title": "TrendForce Cuts AI Server Outlook, Trims 2027 Shipment Growth to About 30% - finance.biggo.com",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qTGZUb0N5akJsaFIwdHdRRTkydjdnZS1SLTFnRUp1LWFSaDRKVEFGNzBfYTRLQS1xeDZ5YWJNVGhCQUI3RTg3WnhCMnBnRC1pREV6LThSMkdjbHRYdEc3aVFYMHBsWFNsM1I4MmRLMkR0ampQREE?oc=5",
+          "description": "TrendForce Cuts AI Server Outlook, Trims 2027 Shipment Growth to About 30% finance.biggo.com",
           "published": "2026-12-04T08:00:00+00:00",
           "matched_trigger": [],
           "matched_watch": [],
@@ -188,20 +188,7 @@
           "signal_score": 2.0
         }
       ],
-      "counter_evidence": [
-        {
-          "title": "Fresh Round of Memory Price Hikes Brewing as Enterprise-Grade Chip Channel Quotes Climb 'Day by Day' - finance.biggo.com",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoNGdYQ3dzWTFLd1NkcEVrMlU2VTVHUVM2c042Z2xUTl94ZXVqQ3dJYmRXOS1wT0l1dURWaVNPSEJlX0xJcDlRZE9tUlJDc2RibEZ0R1Zpa3Njdnc0MkhkYjJnSGNWY1h4eExfeTM0dzhaZzc2dVE?oc=5",
-          "description": "Fresh Round of Memory Price Hikes Brewing as Enterprise-Grade Chip Channel Quotes Climb 'Day by Day' finance.biggo.com",
-          "published": "2026-11-10T08:00:00+00:00",
-          "matched_trigger": [],
-          "matched_watch": [],
-          "matched_counter": [
-            "price hike"
-          ],
-          "signal_score": -1.0
-        }
-      ],
+      "counter_evidence": [],
       "items_scanned": 59
     },
     {
