@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "scores": {
     "downturn_readiness": 40.0,
     "phase": "築頂監控",
@@ -51,20 +51,8 @@
       "weight": 15,
       "state": "WATCH",
       "multiplier": 0.5,
-      "signal_score": 3.0,
+      "signal_score": 1.0,
       "evidence": [
-        {
-          "title": "AI Spending Forecast Cut by 40% as Semiconductor Stocks Slide - Howl.Link",
-          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1UOHZpUklsSERubjlKcUpTWDNoYWNCTVdVcUNmdXBuVktFLWxzQmpSNGlPZ2pmSUNiVVJR?oc=5",
-          "description": "AI Spending Forecast Cut by 40% as Semiconductor Stocks Slide Howl.Link",
-          "published": "2026-12-07T14:06:10+00:00",
-          "matched_trigger": [
-            "forecast cut"
-          ],
-          "matched_watch": [],
-          "matched_counter": [],
-          "signal_score": 2.0
-        },
         {
           "title": "2027 AI Server Shipment Growth Forecast Cut to 28–29% Amid Tighter U.S. Export Controls and Component Supply Imbalances, Says TrendForce - TrendForce",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOVXlsalY5WW5tOVJvT2lzcTlqNUpRR1ZkNlQ1OENPbmpIY0NCVE9wMjNEdTBpSTdnVmRHZjB0SEswc2hHWDZ2ZVJnV0V2Q3pjY0Z5MkYzMllPd3FFYmxOemhoWkU5T2NTMy1rQlpjT24?oc=5",
@@ -118,7 +106,7 @@
           "signal_score": -1.0
         }
       ],
-      "items_scanned": 49
+      "items_scanned": 50
     },
     {
       "id": "csp_dram_inventory_buildup",
@@ -148,7 +136,7 @@
       "weight": 15,
       "state": "TRIGGERED",
       "multiplier": 1.0,
-      "signal_score": 8.0,
+      "signal_score": 6.0,
       "evidence": [
         {
           "title": "Apple's Push for Price Cuts Hits a Wall: Samsung Electro-Mechanics Rejects MLCC Discount for First Time as AI Demand Rewrites Supply Chain Bargaining - BigGo Finance",
@@ -162,18 +150,6 @@
           "matched_watch": [],
           "matched_counter": [],
           "signal_score": 4.0
-        },
-        {
-          "title": "3 China Tech Giants Push Memory Price Cuts as DRAM Slips - shattered.io",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZlJoWWlfaHVmSUtQVV9HOHBIRDJXTDl3YUI2QVgyak9nUWFwWkUyUUhoaHlhQzRBSnRSRGRobFRjT3hIZWYwVjFWTVBEa0ZoVE5WdllDcnZlYWg5QkNpM1VNRzNSTmxVTFM1ZkRUc19BMUF1V211Z3FsTEVVTDJCQ0p3SkY3MXZta2xOaFJmOHVHX1J3VnpQdDl4ZjRiRTg?oc=5",
-          "description": "3 China Tech Giants Push Memory Price Cuts as DRAM Slips shattered.io",
-          "published": "2026-12-18T13:47:57+00:00",
-          "matched_trigger": [
-            "price cut"
-          ],
-          "matched_watch": [],
-          "matched_counter": [],
-          "signal_score": 2.0
         },
         {
           "title": "China's AI Big Three Reverse Course and Cut Orders: Alibaba, Tencent, ByteDance Reportedly Demand Price Cuts from Samsung, SK Hynix and Seek to Trim Multi-Year Purchase Commitments - BigGo Finance",

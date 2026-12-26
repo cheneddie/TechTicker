@@ -1,6 +1,6 @@
 # TechTicker｜硬體價格週期監控
 
-> 最後更新：**2026-12-25**
+> 最後更新：**2026-12-26**
 
 ## Downturn Readiness：**40.0/100**
 
@@ -13,7 +13,7 @@
 | 事件 | 狀態 | 權重 | 最近證據 |
 |---|---:|---:|---|
 | 四大 CSP 下修 AI／資料中心 CapEx 指引 | 🟠 WATCH | 20% | [Neocloud Capex Cut 40% to $754.8B Through 2030 - shattered.io](https://news.google.com/rss/articles/CBMipgFBVV95cUxQbWlPTUotM2lpdU1EanZEYmNLLWJqYzJBVG9wbThPMEtCMzlXWUhLRDViRjRqeGZkaUh2MFhLV1NDVWpEV1hQSE9BR2gxZDRCQnhvQ2ROTHRxN2tWSzRkU21neTlQWnYxamdpdFBmUDUzWS12OE5wOTZrcWpXYXR2dlp6U1dMS2tfbUZoTVA1N3hxNUM0Q2Q5dUFjY2w1bnZBOFdZMTNB?oc=5) |
-| AI Server 出貨預測首次明顯下修 | 🟠 WATCH | 15% | [AI Spending Forecast Cut by 40% as Semiconductor Stocks Slide - Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1UOHZpUklsSERubjlKcUpTWDNoYWNCTVdVcUNmdXBuVktFLWxzQmpSNGlPZ2pmSUNiVVJR?oc=5) |
+| AI Server 出貨預測首次明顯下修 | 🟠 WATCH | 15% | [2027 AI Server Shipment Growth Forecast Cut to 28–29% Amid Tighter U.S. Export Controls and Component Supply Imbalances, Says TrendForce - TrendForce](https://news.google.com/rss/articles/CBMicEFVX3lxTFBOVXlsalY5WW5tOVJvT2lzcTlqNUpRR1ZkNlQ1OENPbmpIY0NCVE9wMjNEdTBpSTdnVmRHZjB0SEswc2hHWDZ2ZVJnV0V2Q3pjY0Z5MkYzMllPd3FFYmxOemhoWkU5T2NTMy1rQlpjT24?oc=5) |
 | CSP Server DRAM 庫存持續累積 | ⚪ UNKNOWN | 15% | — |
 | NAND 供需轉正／合約價 QoQ 轉跌 | ⚪ UNKNOWN | 20% | — |
 | Samsung／SK hynix／Micron 從配額轉向降價搶單 | 🔴 TRIGGERED | 15% | [Apple's Push for Price Cuts Hits a Wall: Samsung Electro-Mechanics Rejects MLCC Discount for First Time as AI Demand Rewrites Supply Chain Bargaining - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFB0X2txV3JabHFMYW5URnZLTkx6eGdobFN6ZTN2MXNlLVVkcHVHZFRLbzNnQ3JxRlpiNWlpX3RGS2Yyc3c3UVhtMnFsaG03dnRidk0xM3pUYkFCNXowek1ibXFUdW9aWHpxX01FMmtWWkZIeFNseEE?oc=5) |
