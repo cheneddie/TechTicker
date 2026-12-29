@@ -1,6 +1,6 @@
 # TechTicker｜硬體價格週期監控
 
-> 最後更新：**2026-12-28**
+> 最後更新：**2026-12-29**
 
 ## Downturn Readiness：**32.5/100**
 
@@ -13,7 +13,7 @@
 | 事件 | 狀態 | 權重 | 最近證據 |
 |---|---:|---:|---|
 | 四大 CSP 下修 AI／資料中心 CapEx 指引 | 🟠 WATCH | 20% | [Neocloud Capex Cut 40% to $754.8B Through 2030 - shattered.io](https://news.google.com/rss/articles/CBMipgFBVV95cUxQbWlPTUotM2lpdU1EanZEYmNLLWJqYzJBVG9wbThPMEtCMzlXWUhLRDViRjRqeGZkaUh2MFhLV1NDVWpEV1hQSE9BR2gxZDRCQnhvQ2ROTHRxN2tWSzRkU21neTlQWnYxamdpdFBmUDUzWS12OE5wOTZrcWpXYXR2dlp6U1dMS2tfbUZoTVA1N3hxNUM0Q2Q5dUFjY2w1bnZBOFdZMTNB?oc=5) |
-| AI Server 出貨預測首次明顯下修 | 🟠 WATCH | 15% | [Oracle Latest Results: EPS beats estimates, stock steady amid forecast cut - scanx.trade](https://news.google.com/rss/articles/CBMirgFBVV95cUxQQThPanNBZkhFOWNlbzVEVkc3Ym5Jcy1mTE5UVUtNZmF0Y09oejFSMUxWSlNLcDMydmtDM2tPbFRHQTBfbjZhZHZHWUVTWXRXci1YcEhYR3RWSHFrY09zOHg0V3htR09WOXI2R012OGFwcTQ3RExvY1FfQk56TlFrUXNIWXNKaV9ESE5IQXFFLUpla2ZtUDlRMWk5bmRHeDdNa0d6Uk1menNBUVdfZHc?oc=5) |
+| AI Server 出貨預測首次明顯下修 | 🟠 WATCH | 15% | [2027 AI Server Shipment Growth Forecast Cut to 28-29% Amid Tighter U.S. Export Controls and Component Supply Imbalances - TechPowerUp](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQY2NhcWwzY2tYVFBybkdjOGJjMy1CM0NWajRuMVZNczVQZFl1TVFqRlN0NnIzTjB5UWJ2ZjJ1TW1JSFVoMnY4aTVyYWdBUXFRYmJHTUlQWk43b01aM3pzWWJVV0VQbVJmZWk2MVpPT2NsVUgzeTBoUXJsVXdqSVdEa0duV0xaanp2bENpbkk2S1BTc29BcTJqLWFzN0xfMmdLc0liYzlkVHhFdlNOWVN5ekNCX19nQ29aeGk1b1AtcEJoZFFWV0hmckExeW1Ca2Raa3ZZNWZCZ21zdlNlbXA3dXY2YkVDdFHSAewBQVVfeXFMTTBZQ3RjZWkzS3QwSU82MzdDNU9xTEdwdG9UeU43UzZBc095U1AzdzltcHRfck80dDhCRktCUTd2RGh2M3RhZHlxNWZuU1RVbldkejBLWWMtRkl3UmNpXzNjekpKMl9jMWhWQkVmVjNkVFd4NlViSXl3NEdRcGdlU0QwZlA4T2RrNWF2LXpoRkpJSHRWMDMwZUUzS2d3STFkM0ZDQnQ5WHlzclhOX2NFczN3bk82QjB2dkd4ZkFRcFJ3UnNLNWVEOEN0R1VWZ3NURUFoYktBc3kxQTJDX19GSDdBbnF2N0NFUl9OaWs?oc=5) |
 | CSP Server DRAM 庫存持續累積 | ⚪ UNKNOWN | 15% | — |
 | NAND 供需轉正／合約價 QoQ 轉跌 | ⚪ UNKNOWN | 20% | — |
 | Samsung／SK hynix／Micron 從配額轉向降價搶單 | 🟠 WATCH | 15% | [China's AI Big Three Reverse Course and Cut Orders: Alibaba, Tencent, ByteDance Reportedly Demand Price Cuts from Samsung, SK Hynix and Seek to Trim Multi-Year Purchase Commitments - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFB6UHFKS0hqY1FqWFNaejI3QlNWUk1GMHMzNXg2TzB1OXI0Yl9KYnJITXo4c2ZETHhBV0lTS3B0WmFRVC1vZ2ZIaHdrQkVTczNYc0lia3NzZk91RGgzSmNCVkl0S2ZiVGx1cm84M20tODQzMFhzT1E?oc=5) |

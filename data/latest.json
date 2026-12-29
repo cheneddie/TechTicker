@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "scores": {
     "downturn_readiness": 32.5,
     "phase": "過熱但尚未反轉",
@@ -51,19 +51,21 @@
       "weight": 15,
       "state": "WATCH",
       "multiplier": 0.5,
-      "signal_score": 3.0,
+      "signal_score": 2.0,
       "evidence": [
         {
-          "title": "Oracle Latest Results: EPS beats estimates, stock steady amid forecast cut - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQThPanNBZkhFOWNlbzVEVkc3Ym5Jcy1mTE5UVUtNZmF0Y09oejFSMUxWSlNLcDMydmtDM2tPbFRHQTBfbjZhZHZHWUVTWXRXci1YcEhYR3RWSHFrY09zOHg0V3htR09WOXI2R012OGFwcTQ3RExvY1FfQk56TlFrUXNIWXNKaV9ESE5IQXFFLUpla2ZtUDlRMWk5bmRHeDdNa0d6Uk1menNBUVdfZHc?oc=5",
-          "description": "Oracle Latest Results: EPS beats estimates, stock steady amid forecast cut scanx.trade",
-          "published": "2026-12-23T14:04:04+00:00",
+          "title": "2027 AI Server Shipment Growth Forecast Cut to 28-29% Amid Tighter U.S. Export Controls and Component Supply Imbalances - TechPowerUp",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQY2NhcWwzY2tYVFBybkdjOGJjMy1CM0NWajRuMVZNczVQZFl1TVFqRlN0NnIzTjB5UWJ2ZjJ1TW1JSFVoMnY4aTVyYWdBUXFRYmJHTUlQWk43b01aM3pzWWJVV0VQbVJmZWk2MVpPT2NsVUgzeTBoUXJsVXdqSVdEa0duV0xaanp2bENpbkk2S1BTc29BcTJqLWFzN0xfMmdLc0liYzlkVHhFdlNOWVN5ekNCX19nQ29aeGk1b1AtcEJoZFFWV0hmckExeW1Ca2Raa3ZZNWZCZ21zdlNlbXA3dXY2YkVDdFHSAewBQVVfeXFMTTBZQ3RjZWkzS3QwSU82MzdDNU9xTEdwdG9UeU43UzZBc095U1AzdzltcHRfck80dDhCRktCUTd2RGh2M3RhZHlxNWZuU1RVbldkejBLWWMtRkl3UmNpXzNjekpKMl9jMWhWQkVmVjNkVFd4NlViSXl3NEdRcGdlU0QwZlA4T2RrNWF2LXpoRkpJSHRWMDMwZUUzS2d3STFkM0ZDQnQ5WHlzclhOX2NFczN3bk82QjB2dkd4ZkFRcFJ3UnNLNWVEOEN0R1VWZ3NURUFoYktBc3kxQTJDX19GSDdBbnF2N0NFUl9OaWs?oc=5",
+          "description": "2027 AI Server Shipment Growth Forecast Cut to 28-29% Amid Tighter U.S. Export Controls and Component Supply Imbalances TechPowerUp",
+          "published": "2026-12-23T20:30:14+00:00",
           "matched_trigger": [
             "forecast cut"
           ],
           "matched_watch": [],
-          "matched_counter": [],
-          "signal_score": 2.0
+          "matched_counter": [
+            "shipment growth"
+          ],
+          "signal_score": 1.0
         },
         {
           "title": "2027 AI Server Shipment Growth Forecast Cut to 28–29% Amid Tighter U.S. Export Controls and Component Supply Imbalances, Says TrendForce - TrendForce",
@@ -82,6 +84,18 @@
       ],
       "counter_evidence": [
         {
+          "title": "TrendForce cuts AI server shipment growth forecast amid regulatory and supply chain concerns - New Electronics",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaGh0MmsyVFl1RjFBWXUyVGJaZXdlb0dLcmtTTzM0MXVXS3hSY1p3OU8tTTdpUUR1dklLOG9BT19xUDNOOXg4MkFxS1BFMEs1NTdsOVF3bXh4dl9VcjkxcU8yVkVqS2xhbEZZMGxSVlRuLUQzc1o4OUNuZ3VOeklvUDVDMWZySktDa0pyVW5HVkhiSlVJbC1DTzQzWUN6UWc0a3dfcDUtVVVoSENWLUhLYWJXR3NVMVc2UG9OUWV2U3pqcGkxYm1qMUJhZlgzSG9zWWJLbw?oc=5",
+          "description": "TrendForce cuts AI server shipment growth forecast amid regulatory and supply chain concerns New Electronics",
+          "published": "2026-12-28T22:32:18+00:00",
+          "matched_trigger": [],
+          "matched_watch": [],
+          "matched_counter": [
+            "shipment growth"
+          ],
+          "signal_score": -1.0
+        },
+        {
           "title": "Two Headwinds Converge: U.S. Restrictions and Component Shortages Persist, 2027 AI Server Shipment Growth Estimated to Slow to 28% - BigGo Finance",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OZl9iTjJWNENmTFFobjl2Z2h0QzRoZXBFSEt5ZlRFQm9pbDdiSFJiY1otQmIwX0xLQXo1LWYtbk5wWjA1ampwZFJCWGNVYld6LWRDUjhkZFB0b2ZfcmZGM1B2d2dQOXRWRS0zSVpqanBlTndTQ0E?oc=5",
           "description": "Two Headwinds Converge: U.S. Restrictions and Component Shortages Persist, 2027 AI Server Shipment Growth Estimated to Slow to 28% BigGo Finance",
@@ -98,18 +112,6 @@
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOXzVIRlFGdzBmTl9DWUlkcVpoeUJiVEFBOFBTLThBS0FzZDB4bUNmeHZEZXlsb1E4bzByLUt1S2d1eFdsaFBka2stR2luWjZoaDQzVGFxVERGUWc3T1BHdXdDeEY5M3duS1Q0MVByZno1M3RheFJPcFhkenJYMFltYTZWS1RrZ0h6a3JoZVhya2EzSUZCUUxWQ2UwbU42dFd1UUNhSVFnTQ?oc=5",
           "description": "TrendForce cuts 2027 AI server shipment growth forecast to 30% Telecompaper",
           "published": "2026-12-06T08:00:00+00:00",
-          "matched_trigger": [],
-          "matched_watch": [],
-          "matched_counter": [
-            "shipment growth"
-          ],
-          "signal_score": -1.0
-        },
-        {
-          "title": "TrendForce Cuts 2027 AI Server Shipment Growth Forecast to 30% as Component Shortages and Export Controls Bite - BigGo Finance",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2M0tOQWZZaU1VTUVkSGpRXzRUbmNwVFNIdHB3NnUwVktYSHd1ZFA1aGUtVXBPOEF1bkVEWnJHdTZVdnJTS3ZwNXBXMXRuaGVyT2VsSlZTU01nSmFQQ09PREVKQXN6OEJhM1pBcDR0aVpNTG5CQnc?oc=5",
-          "description": "TrendForce Cuts 2027 AI Server Shipment Growth Forecast to 30% as Component Shortages and Export Controls Bite BigGo Finance",
-          "published": "2026-12-04T08:00:00+00:00",
           "matched_trigger": [],
           "matched_watch": [],
           "matched_counter": [
@@ -140,7 +142,7 @@
       "signal_score": 0.0,
       "evidence": [],
       "counter_evidence": [],
-      "items_scanned": 6
+      "items_scanned": 5
     },
     {
       "id": "memory_vendor_discounting",
@@ -165,6 +167,18 @@
       ],
       "counter_evidence": [
         {
+          "title": "Fresh Round of Memory Price Hikes Brewing as Enterprise-Grade Chip Channel Quotes Climb 'Day by Day' - finance.biggo.com",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoNGdYQ3dzWTFLd1NkcEVrMlU2VTVHUVM2c042Z2xUTl94ZXVqQ3dJYmRXOS1wT0l1dURWaVNPSEJlX0xJcDlRZE9tUlJDc2RibEZ0R1Zpa3Njdnc0MkhkYjJnSGNWY1h4eExfeTM0dzhaZzc2dVE?oc=5",
+          "description": "Fresh Round of Memory Price Hikes Brewing as Enterprise-Grade Chip Channel Quotes Climb 'Day by Day' finance.biggo.com",
+          "published": "2026-11-10T08:00:00+00:00",
+          "matched_trigger": [],
+          "matched_watch": [],
+          "matched_counter": [
+            "price hike"
+          ],
+          "signal_score": -1.0
+        },
+        {
           "title": "Memory Shortage May Drag On Until 2030; Memory Chip Stocks Plunge, Apple Forced to Raise Prices - BigGo Finance",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96T1E2SGEzeWtobmZGYnVfSTY1V0lNUW40Z25WVGpaZ3RsekN6eWFlWlpMQ0h6UmxSYWlCWDM3WnlNd3JBQVd6NkNWWlhTNUFuWURBb1hZOEZsakRpMlpZZHpTZE1ZYmRNcG16d2VCaUFIam9seUE?oc=5",
           "description": "Memory Shortage May Drag On Until 2030; Memory Chip Stocks Plunge, Apple Forced to Raise Prices BigGo Finance",
@@ -177,7 +191,7 @@
           "signal_score": -1.0
         }
       ],
-      "items_scanned": 59
+      "items_scanned": 58
     },
     {
       "id": "dram_fab_output_earlier",
