@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "scores": {
     "downturn_readiness": 32.5,
     "phase": "過熱但尚未反轉",
@@ -51,21 +51,19 @@
       "weight": 15,
       "state": "WATCH",
       "multiplier": 0.5,
-      "signal_score": 2.0,
+      "signal_score": 3.0,
       "evidence": [
         {
-          "title": "2027 AI Server Shipment Growth Forecast Cut to 28-29% Amid Tighter U.S. Export Controls and Component Supply Imbalances - TechPowerUp",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQY2NhcWwzY2tYVFBybkdjOGJjMy1CM0NWajRuMVZNczVQZFl1TVFqRlN0NnIzTjB5UWJ2ZjJ1TW1JSFVoMnY4aTVyYWdBUXFRYmJHTUlQWk43b01aM3pzWWJVV0VQbVJmZWk2MVpPT2NsVUgzeTBoUXJsVXdqSVdEa0duV0xaanp2bENpbkk2S1BTc29BcTJqLWFzN0xfMmdLc0liYzlkVHhFdlNOWVN5ekNCX19nQ29aeGk1b1AtcEJoZFFWV0hmckExeW1Ca2Raa3ZZNWZCZ21zdlNlbXA3dXY2YkVDdFHSAewBQVVfeXFMTTBZQ3RjZWkzS3QwSU82MzdDNU9xTEdwdG9UeU43UzZBc095U1AzdzltcHRfck80dDhCRktCUTd2RGh2M3RhZHlxNWZuU1RVbldkejBLWWMtRkl3UmNpXzNjekpKMl9jMWhWQkVmVjNkVFd4NlViSXl3NEdRcGdlU0QwZlA4T2RrNWF2LXpoRkpJSHRWMDMwZUUzS2d3STFkM0ZDQnQ5WHlzclhOX2NFczN3bk82QjB2dkd4ZkFRcFJ3UnNLNWVEOEN0R1VWZ3NURUFoYktBc3kxQTJDX19GSDdBbnF2N0NFUl9OaWs?oc=5",
-          "description": "2027 AI Server Shipment Growth Forecast Cut to 28-29% Amid Tighter U.S. Export Controls and Component Supply Imbalances TechPowerUp",
-          "published": "2026-12-23T20:30:14+00:00",
+          "title": "Oracle Latest Results: EPS beats estimates, stock steady amid forecast cut - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQThPanNBZkhFOWNlbzVEVkc3Ym5Jcy1mTE5UVUtNZmF0Y09oejFSMUxWSlNLcDMydmtDM2tPbFRHQTBfbjZhZHZHWUVTWXRXci1YcEhYR3RWSHFrY09zOHg0V3htR09WOXI2R012OGFwcTQ3RExvY1FfQk56TlFrUXNIWXNKaV9ESE5IQXFFLUpla2ZtUDlRMWk5bmRHeDdNa0d6Uk1menNBUVdfZHc?oc=5",
+          "description": "Oracle Latest Results: EPS beats estimates, stock steady amid forecast cut scanx.trade",
+          "published": "2026-12-23T14:04:04+00:00",
           "matched_trigger": [
             "forecast cut"
           ],
           "matched_watch": [],
-          "matched_counter": [
-            "shipment growth"
-          ],
-          "signal_score": 1.0
+          "matched_counter": [],
+          "signal_score": 2.0
         },
         {
           "title": "2027 AI Server Shipment Growth Forecast Cut to 28–29% Amid Tighter U.S. Export Controls and Component Supply Imbalances, Says TrendForce - TrendForce",
@@ -99,7 +97,7 @@
           "title": "Two Headwinds Converge: U.S. Restrictions and Component Shortages Persist, 2027 AI Server Shipment Growth Estimated to Slow to 28% - BigGo Finance",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OZl9iTjJWNENmTFFobjl2Z2h0QzRoZXBFSEt5ZlRFQm9pbDdiSFJiY1otQmIwX0xLQXo1LWYtbk5wWjA1ampwZFJCWGNVYld6LWRDUjhkZFB0b2ZfcmZGM1B2d2dQOXRWRS0zSVpqanBlTndTQ0E?oc=5",
           "description": "Two Headwinds Converge: U.S. Restrictions and Component Shortages Persist, 2027 AI Server Shipment Growth Estimated to Slow to 28% BigGo Finance",
-          "published": "2026-12-26T20:24:31+00:00",
+          "published": "2026-12-23T10:25:00+00:00",
           "matched_trigger": [],
           "matched_watch": [],
           "matched_counter": [
@@ -142,7 +140,7 @@
       "signal_score": 0.0,
       "evidence": [],
       "counter_evidence": [],
-      "items_scanned": 5
+      "items_scanned": 6
     },
     {
       "id": "memory_vendor_discounting",
@@ -166,6 +164,18 @@
         }
       ],
       "counter_evidence": [
+        {
+          "title": "PC DRAM Rise Slows to 13-18%; Power Chips on Allocation - shattered.io",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNGNKR190UDlwOXVYWW9yU1JPa0FwZlJjbVd1cFlTT19vbEhwa3FNUndrbWx4b1Q4SXVVd2NjdXVOc2RyMzU4TXEzMzFrNXRyUHNKb1FRYVpXclNoNXF6Ny1QX1dfamhha051M0Nya0hwaXhqbEpGdXFMaFRTekYwaFVaMkpSbi1WTW1xMG5sYVM1YnpJeGNUbjRHOVBLX0U?oc=5",
+          "description": "PC DRAM Rise Slows to 13-18%; Power Chips on Allocation shattered.io",
+          "published": "2026-11-25T02:11:47+00:00",
+          "matched_trigger": [],
+          "matched_watch": [],
+          "matched_counter": [
+            "allocation"
+          ],
+          "signal_score": -1.0
+        },
         {
           "title": "Fresh Round of Memory Price Hikes Brewing as Enterprise-Grade Chip Channel Quotes Climb 'Day by Day' - finance.biggo.com",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoNGdYQ3dzWTFLd1NkcEVrMlU2VTVHUVM2c042Z2xUTl94ZXVqQ3dJYmRXOS1wT0l1dURWaVNPSEJlX0xJcDlRZE9tUlJDc2RibEZ0R1Zpa3Njdnc0MkhkYjJnSGNWY1h4eExfeTM0dzhaZzc2dVE?oc=5",
@@ -191,7 +201,7 @@
           "signal_score": -1.0
         }
       ],
-      "items_scanned": 58
+      "items_scanned": 59
     },
     {
       "id": "dram_fab_output_earlier",
