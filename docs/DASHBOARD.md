@@ -1,6 +1,6 @@
 # TechTicker｜硬體價格週期監控
 
-> 最後更新：**2026-12-30**
+> 最後更新：**2026-12-31**
 
 ## Downturn Readiness：**32.5/100**
 
@@ -16,7 +16,7 @@
 | AI Server 出貨預測首次明顯下修 | 🟠 WATCH | 15% | [Oracle Latest Results: EPS beats estimates, stock steady amid forecast cut - scanx.trade](https://news.google.com/rss/articles/CBMirgFBVV95cUxQQThPanNBZkhFOWNlbzVEVkc3Ym5Jcy1mTE5UVUtNZmF0Y09oejFSMUxWSlNLcDMydmtDM2tPbFRHQTBfbjZhZHZHWUVTWXRXci1YcEhYR3RWSHFrY09zOHg0V3htR09WOXI2R012OGFwcTQ3RExvY1FfQk56TlFrUXNIWXNKaV9ESE5IQXFFLUpla2ZtUDlRMWk5bmRHeDdNa0d6Uk1menNBUVdfZHc?oc=5) |
 | CSP Server DRAM 庫存持續累積 | ⚪ UNKNOWN | 15% | — |
 | NAND 供需轉正／合約價 QoQ 轉跌 | ⚪ UNKNOWN | 20% | — |
-| Samsung／SK hynix／Micron 從配額轉向降價搶單 | 🟠 WATCH | 15% | [China's AI Big Three Reverse Course and Cut Orders: Alibaba, Tencent, ByteDance Reportedly Demand Price Cuts from Samsung, SK Hynix and Seek to Trim Multi-Year Purchase Commitments - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFB6UHFKS0hqY1FqWFNaejI3QlNWUk1GMHMzNXg2TzB1OXI0Yl9KYnJITXo4c2ZETHhBV0lTS3B0WmFRVC1vZ2ZIaHdrQkVTczNYc0lia3NzZk91RGgzSmNCVkl0S2ZiVGx1cm84M20tODQzMFhzT1E?oc=5) |
+| Samsung／SK hynix／Micron 從配額轉向降價搶單 | 🟠 WATCH | 15% | [China's AI Big Three Reverse Course and Cut Orders: Alibaba, Tencent, ByteDance Reportedly Demand Price Cuts from Samsung, SK Hynix and Seek to Trim Multi-Year Purchase Commitments - finance.biggo.com](https://news.google.com/rss/articles/CBMidkFVX3lxTFB6UHFKS0hqY1FqWFNaejI3QlNWUk1GMHMzNXg2TzB1OXI0Yl9KYnJITXo4c2ZETHhBV0lTS3B0WmFRVC1vZ2ZIaHdrQkVTczNYc0lia3NzZk91RGgzSmNCVkl0S2ZiVGx1cm84M20tODQzMFhzT1E?oc=5) |
 | DRAM 新廠大量產出時程由 2028 提前至 2027 | 🟠 WATCH | 15% | [[News] TSMC’s Taichung 1.4nm P1, P2 Fabs Could Begin Mass Production in 2027, Ahead of 2028 Plan - TrendForce](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOUNMQVljR3VnakJqanNtcjBjY0h0d1NFZGpFUmN2cEpvUm1LcHF6UjVEanZRbFlGNXpVNU51RkxoN0Fla2VsVm1wSmZ1VmxqbU9MZGQ4WnZuallyZVNWYkhDTXYwNUxpbFZjZDNIVEZmelJmOTBRUTR5WVFxSGdZOE9iaUlSTk9pU202b01tLWRpaF9BLXZZSUtDLVJ4VGU2bGJnY29FemtpZVlkSFYxU1lNb0J0OXl0Rjk3cGZkejUtSG9BZ3R0NUxNd1JwcVFK?oc=5) |
 
 ### 公開價格代理

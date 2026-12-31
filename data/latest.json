@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "scores": {
     "downturn_readiness": 32.5,
     "phase": "過熱但尚未反轉",
@@ -43,7 +43,7 @@
         }
       ],
       "counter_evidence": [],
-      "items_scanned": 59
+      "items_scanned": 58
     },
     {
       "id": "ai_server_forecast_down",
@@ -97,7 +97,7 @@
           "title": "Two Headwinds Converge: U.S. Restrictions and Component Shortages Persist, 2027 AI Server Shipment Growth Estimated to Slow to 28% - BigGo Finance",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OZl9iTjJWNENmTFFobjl2Z2h0QzRoZXBFSEt5ZlRFQm9pbDdiSFJiY1otQmIwX0xLQXo1LWYtbk5wWjA1ampwZFJCWGNVYld6LWRDUjhkZFB0b2ZfcmZGM1B2d2dQOXRWRS0zSVpqanBlTndTQ0E?oc=5",
           "description": "Two Headwinds Converge: U.S. Restrictions and Component Shortages Persist, 2027 AI Server Shipment Growth Estimated to Slow to 28% BigGo Finance",
-          "published": "2026-12-23T10:25:00+00:00",
+          "published": "2026-12-26T20:24:31+00:00",
           "matched_trigger": [],
           "matched_watch": [],
           "matched_counter": [
@@ -118,7 +118,7 @@
           "signal_score": -1.0
         }
       ],
-      "items_scanned": 50
+      "items_scanned": 53
     },
     {
       "id": "csp_dram_inventory_buildup",
@@ -151,9 +151,9 @@
       "signal_score": 2.0,
       "evidence": [
         {
-          "title": "China's AI Big Three Reverse Course and Cut Orders: Alibaba, Tencent, ByteDance Reportedly Demand Price Cuts from Samsung, SK Hynix and Seek to Trim Multi-Year Purchase Commitments - BigGo Finance",
+          "title": "China's AI Big Three Reverse Course and Cut Orders: Alibaba, Tencent, ByteDance Reportedly Demand Price Cuts from Samsung, SK Hynix and Seek to Trim Multi-Year Purchase Commitments - finance.biggo.com",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6UHFKS0hqY1FqWFNaejI3QlNWUk1GMHMzNXg2TzB1OXI0Yl9KYnJITXo4c2ZETHhBV0lTS3B0WmFRVC1vZ2ZIaHdrQkVTczNYc0lia3NzZk91RGgzSmNCVkl0S2ZiVGx1cm84M20tODQzMFhzT1E?oc=5",
-          "description": "China's AI Big Three Reverse Course and Cut Orders: Alibaba, Tencent, ByteDance Reportedly Demand Price Cuts from Samsung, SK Hynix and Seek to Trim Multi-Year Purchase Commitments BigGo Finance",
+          "description": "China's AI Big Three Reverse Course and Cut Orders: Alibaba, Tencent, ByteDance Reportedly Demand Price Cuts from Samsung, SK Hynix and Seek to Trim Multi-Year Purchase Commitments finance.biggo.com",
           "published": "2026-12-17T08:00:00+00:00",
           "matched_trigger": [
             "price cut"
@@ -165,18 +165,6 @@
       ],
       "counter_evidence": [
         {
-          "title": "PC DRAM Rise Slows to 13-18%; Power Chips on Allocation - shattered.io",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNGNKR190UDlwOXVYWW9yU1JPa0FwZlJjbVd1cFlTT19vbEhwa3FNUndrbWx4b1Q4SXVVd2NjdXVOc2RyMzU4TXEzMzFrNXRyUHNKb1FRYVpXclNoNXF6Ny1QX1dfamhha051M0Nya0hwaXhqbEpGdXFMaFRTekYwaFVaMkpSbi1WTW1xMG5sYVM1YnpJeGNUbjRHOVBLX0U?oc=5",
-          "description": "PC DRAM Rise Slows to 13-18%; Power Chips on Allocation shattered.io",
-          "published": "2026-11-25T02:11:47+00:00",
-          "matched_trigger": [],
-          "matched_watch": [],
-          "matched_counter": [
-            "allocation"
-          ],
-          "signal_score": -1.0
-        },
-        {
           "title": "Fresh Round of Memory Price Hikes Brewing as Enterprise-Grade Chip Channel Quotes Climb 'Day by Day' - finance.biggo.com",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoNGdYQ3dzWTFLd1NkcEVrMlU2VTVHUVM2c042Z2xUTl94ZXVqQ3dJYmRXOS1wT0l1dURWaVNPSEJlX0xJcDlRZE9tUlJDc2RibEZ0R1Zpa3Njdnc0MkhkYjJnSGNWY1h4eExfeTM0dzhaZzc2dVE?oc=5",
           "description": "Fresh Round of Memory Price Hikes Brewing as Enterprise-Grade Chip Channel Quotes Climb 'Day by Day' finance.biggo.com",
@@ -187,21 +175,9 @@
             "price hike"
           ],
           "signal_score": -1.0
-        },
-        {
-          "title": "Memory Shortage May Drag On Until 2030; Memory Chip Stocks Plunge, Apple Forced to Raise Prices - BigGo Finance",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96T1E2SGEzeWtobmZGYnVfSTY1V0lNUW40Z25WVGpaZ3RsekN6eWFlWlpMQ0h6UmxSYWlCWDM3WnlNd3JBQVd6NkNWWlhTNUFuWURBb1hZOEZsakRpMlpZZHpTZE1ZYmRNcG16d2VCaUFIam9seUE?oc=5",
-          "description": "Memory Shortage May Drag On Until 2030; Memory Chip Stocks Plunge, Apple Forced to Raise Prices BigGo Finance",
-          "published": "2026-11-04T08:00:00+00:00",
-          "matched_trigger": [],
-          "matched_watch": [],
-          "matched_counter": [
-            "raise prices"
-          ],
-          "signal_score": -1.0
         }
       ],
-      "items_scanned": 59
+      "items_scanned": 58
     },
     {
       "id": "dram_fab_output_earlier",
@@ -225,7 +201,7 @@
         }
       ],
       "counter_evidence": [],
-      "items_scanned": 57
+      "items_scanned": 56
     }
   ],
   "fred": {
