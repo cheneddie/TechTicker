@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "scores": {
     "downturn_readiness": 32.5,
     "phase": "過熱但尚未反轉",
@@ -43,7 +43,7 @@
         }
       ],
       "counter_evidence": [],
-      "items_scanned": 59
+      "items_scanned": 60
     },
     {
       "id": "ai_server_forecast_down",
@@ -94,10 +94,10 @@
           "signal_score": -1.0
         },
         {
-          "title": "Two Headwinds Converge: U.S. Restrictions and Component Shortages Persist, 2027 AI Server Shipment Growth Estimated to Slow to 28% - BigGo Finance",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OZl9iTjJWNENmTFFobjl2Z2h0QzRoZXBFSEt5ZlRFQm9pbDdiSFJiY1otQmIwX0xLQXo1LWYtbk5wWjA1ampwZFJCWGNVYld6LWRDUjhkZFB0b2ZfcmZGM1B2d2dQOXRWRS0zSVpqanBlTndTQ0E?oc=5",
-          "description": "Two Headwinds Converge: U.S. Restrictions and Component Shortages Persist, 2027 AI Server Shipment Growth Estimated to Slow to 28% BigGo Finance",
-          "published": "2026-12-23T08:00:00+00:00",
+          "title": "TrendForce Cuts 2027 AI Server Shipment Growth Forecast to 30% as Component Shortages and Export Controls Bite - BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2M0tOQWZZaU1VTUVkSGpRXzRUbmNwVFNIdHB3NnUwVktYSHd1ZFA1aGUtVXBPOEF1bkVEWnJHdTZVdnJTS3ZwNXBXMXRuaGVyT2VsSlZTU01nSmFQQ09PREVKQXN6OEJhM1pBcDR0aVpNTG5CQnc?oc=5",
+          "description": "TrendForce Cuts 2027 AI Server Shipment Growth Forecast to 30% as Component Shortages and Export Controls Bite BigGo Finance",
+          "published": "2026-12-04T08:00:00+00:00",
           "matched_trigger": [],
           "matched_watch": [],
           "matched_counter": [
@@ -106,9 +106,9 @@
           "signal_score": -1.0
         },
         {
-          "title": "TrendForce Cuts 2027 AI Server Shipment Growth Forecast to 30% as Component Shortages and Export Controls Bite - BigGo Finance",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2M0tOQWZZaU1VTUVkSGpRXzRUbmNwVFNIdHB3NnUwVktYSHd1ZFA1aGUtVXBPOEF1bkVEWnJHdTZVdnJTS3ZwNXBXMXRuaGVyT2VsSlZTU01nSmFQQ09PREVKQXN6OEJhM1pBcDR0aVpNTG5CQnc?oc=5",
-          "description": "TrendForce Cuts 2027 AI Server Shipment Growth Forecast to 30% as Component Shortages and Export Controls Bite BigGo Finance",
+          "title": "TrendForce Cuts AI Server Outlook, Trims 2027 Shipment Growth to About 30% - finance.biggo.com",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qTGZUb0N5akJsaFIwdHdRRTkydjdnZS1SLTFnRUp1LWFSaDRKVEFGNzBfYTRLQS1xeDZ5YWJNVGhCQUI3RTg3WnhCMnBnRC1pREV6LThSMkdjbHRYdEc3aVFYMHBsWFNsM1I4MmRLMkR0ampQREE?oc=5",
+          "description": "TrendForce Cuts AI Server Outlook, Trims 2027 Shipment Growth to About 30% finance.biggo.com",
           "published": "2026-12-04T08:00:00+00:00",
           "matched_trigger": [],
           "matched_watch": [],
@@ -140,7 +140,7 @@
       "signal_score": 0.0,
       "evidence": [],
       "counter_evidence": [],
-      "items_scanned": 6
+      "items_scanned": 7
     },
     {
       "id": "memory_vendor_discounting",
@@ -189,7 +189,7 @@
           "signal_score": -1.0
         }
       ],
-      "items_scanned": 58
+      "items_scanned": 57
     },
     {
       "id": "dram_fab_output_earlier",
